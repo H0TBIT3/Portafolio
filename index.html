@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Matías Mazo Moreno | Desarrollo de software</title>
+  <meta name="description" content="Portafolio de Matías Mazo Moreno: proyectos de desarrollo de software.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ===================== MENÚ ===================== -->
+  <header class="menu">
+    <a href="#inicio" class="logo">MM</a>
+    <nav>
+      <a href="#sobre-mi">Sobre mí</a>
+      <a href="#proyectos">Proyectos</a>
+      <a href="#habilidades">Habilidades</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ===================== PORTADA ===================== -->
+    <section id="inicio" class="portada">
+      <p class="saludo">Hola, soy</p>
+      <h1>Matías Mazo Moreno</h1>
+      <p class="rol">Desarrollo páginas web con HTML, CSS y JavaScript. Me gusta convertir ideas en sitios que la gente puede usar.</p>
+      <div class="botones">
+        <a href="#proyectos" class="boton">Ver mis proyectos</a>
+      </div>
+    </section>
+
+    <!-- ===================== SOBRE MÍ ===================== -->
+    <section id="sobre-mi">
+      <h2>Sobre mí</h2>
+      <p>Soy aprendiz de Análisis y Desarrollo de Software en el SENA (Centro Tecnológico del Mobiliario, Medellín) y estoy en mi último trimestre. He construido páginas web con HTML, CSS y JavaScript, he trabajado con bases de datos SQL y uso Git y GitHub para guardar versiones y trabajar en equipo. Busco mi etapa práctica en un equipo donde pueda aportar y seguir aprendiendo.</p>
+    </section>
+
+    <!-- ===================== PROYECTOS ===================== -->
+    <section id="proyectos">
+      <h2>Proyectos</h2>
+      <div class="proyectos">
+
+        <!-- ---------- PROYECTO 1: HOT BITE ---------- -->
+        <article class="proyecto">
+          <div class="carrusel">
+            <img src="img/hotbite-1.svg" alt="Tarjeta del proyecto Hot Bite: catálogo de gomitas picantes con el eslogan No pica, domina" class="activa">
+            <img src="img/hotbite-2.svg" alt="Tarjeta con mi parte en Hot Bite: desarrollo de la página y publicación en GitHub Pages">
+            <button class="flecha anterior" aria-label="Imagen anterior">‹</button>
+            <button class="flecha siguiente" aria-label="Imagen siguiente">›</button>
+          </div>
+          <div class="info">
+            <h3>Hot Bite</h3>
+            <p><strong>Problema:</strong> un emprendimiento de gomitas picantes mostraba sus productos solo por redes sociales y sus clientes no tenían un catálogo completo en un solo lugar.</p>
+            <p><strong>Solución:</strong> una página web con el catálogo de productos, con enlaces a TikTok, Instagram y WhatsApp para hacer pedidos.</p>
+            <p><strong>Mi parte:</strong> desarrollé la página con HTML y CSS en archivos separados, la publiqué en GitHub Pages y la estoy conectando con Supabase para administrar los productos desde un panel.</p>
+            <ul class="etiquetas">
+              <li>HTML</li><li>CSS</li><li>JavaScript</li><li>Supabase</li><li>GitHub Pages</li>
+            </ul>
+            <div class="enlaces">
+              <a href="https://github.com/H0TBIT3/HOTBITEE" target="_blank" rel="noopener noreferrer">Código</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- ---------- PROYECTO 2: RAUHN ---------- -->
+        <article class="proyecto">
+          <div class="carrusel">
+            <img src="img/rauhn-1.svg" alt="Tarjeta del proyecto RAUHN: tienda streetwear de acceso privado" class="activa">
+            <img src="img/rauhn-2.svg" alt="Tarjeta con mi parte en RAUHN: diapositivas, manual de uso y documentación">
+            <button class="flecha anterior" aria-label="Imagen anterior">‹</button>
+            <button class="flecha siguiente" aria-label="Imagen siguiente">›</button>
+          </div>
+          <div class="info">
+            <h3>RAUHN</h3>
+            <p><strong>Problema:</strong> una marca de ropa streetwear necesitaba una tienda en línea con acceso privado para sus clientes.</p>
+            <p><strong>Solución:</strong> un sitio web de tienda de acceso privado, publicado en Vercel, desarrollado como proyecto de formación en equipo.</p>
+            <p><strong>Mi parte:</strong> preparé las diapositivas de la sustentación y el manual de uso con capturas, y trabajé en la documentación y las pruebas del proyecto.</p>
+            <ul class="etiquetas">
+              <li>Vercel</li><li>SQL</li><li>Git y GitHub</li><li>Trabajo en equipo</li>
+            </ul>
+            <div class="enlaces">
+              <a href="https://rauhn-frontend.vercel.app" target="_blank" rel="noopener noreferrer">Ver demo</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- ---------- PROYECTO 3: ESTE PORTAFOLIO ---------- -->
+        <article class="proyecto">
+          <div class="carrusel">
+            <img src="img/portafolio-1.svg" alt="Tarjeta de este portafolio, publicado con GitHub Pages" class="activa">
+            <img src="img/portafolio-2.svg" alt="Tarjeta con mi parte en el portafolio: personalización, publicación y robot de revisión">
+            <button class="flecha anterior" aria-label="Imagen anterior">‹</button>
+            <button class="flecha siguiente" aria-label="Imagen siguiente">›</button>
+          </div>
+          <div class="info">
+            <h3>Este portafolio</h3>
+            <p><strong>Problema:</strong> necesitaba mostrar mi trabajo en un solo enlace.</p>
+            <p><strong>Solución:</strong> un sitio publicado con GitHub Pages.</p>
+            <p><strong>Mi parte:</strong> lo personalicé con mis datos, lo publiqué con Git y le agregué un robot de GitHub Actions que revisa el HTML en cada Pull Request.</p>
+            <ul class="etiquetas"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>GitHub Actions</li></ul>
+            <div class="enlaces">
+              <a href="https://github.com/h0tbit3/h0tbit3.github.io" target="_blank" rel="noopener noreferrer">Código</a>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- ===================== HABILIDADES ===================== -->
+    <section id="habilidades">
+      <h2>Habilidades</h2>
+      <div class="grupo">
+        <h3>Lo que uso</h3>
+        <ul class="etiquetas grandes">
+          <li>HTML</li><li>CSS</li><li>JavaScript</li><li>SQL</li><li>Python</li><li>Git y GitHub</li>
+        </ul>
+      </div>
+      <div class="grupo">
+        <h3>Cómo trabajo</h3>
+        <ul class="etiquetas grandes">
+          <li>Trabajo en equipo</li><li>Documentación</li><li>Pull Requests</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===================== CONTACTO ===================== -->
+    <section id="contacto">
+      <h2>Contacto</h2>
+      <p>¿Tienes una vacante de práctica o un proyecto? Escríbeme.</p>
+      <div class="enlaces contacto">
+        <a href="mailto:morenomazo84@gmail.com">Correo</a>
+        <a href="https://github.com/h0tbit3" target="_blank" rel="noopener noreferrer">GitHub</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© <span id="anio"></span> Matías Mazo Moreno · Hecho con HTML, CSS y JavaScript</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

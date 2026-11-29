@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450" role="img">
+<rect width="800" height="450" fill="#fff4ee"/>
+<text x="48" y="120" font-family="sans-serif" font-size="22" fill="#8a3a22">Proyecto personal</text>
+<text x="48" y="200" font-family="sans-serif" font-size="56" font-weight="700" fill="#2b0f0a">Mi parte en Hot Bite</text>
+<text x="48" y="260" font-family="sans-serif" font-size="24" fill="#2b0f0a">Desarrollé la página completa</text>
+<text x="48" y="296" font-family="sans-serif" font-size="24" fill="#2b0f0a">HTML y CSS en archivos separados</text>
+<text x="48" y="332" font-family="sans-serif" font-size="24" fill="#2b0f0a">Publicada en GitHub Pages</text>
+<text x="48" y="368" font-family="sans-serif" font-size="24" fill="#2b0f0a">Conectándola con Supabase</text>
+<text x="48" y="410" font-family="sans-serif" font-size="20" fill="#8a3a22">GitHub Pages · Supabase</text></svg>

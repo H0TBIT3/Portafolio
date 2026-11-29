@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450" role="img">
+<rect width="800" height="450" fill="#14213d"/>
+<text x="48" y="120" font-family="sans-serif" font-size="22" fill="#9fb0cc">Personalicé la plantilla con mis datos</text>
+<text x="48" y="200" font-family="sans-serif" font-size="56" font-weight="700" fill="#e9eef7">Mi parte en el portafolio</text>
+<text x="48" y="260" font-family="sans-serif" font-size="24" fill="#e9eef7">Lo publiqué con Git y GitHub Pages</text>
+<text x="48" y="296" font-family="sans-serif" font-size="24" fill="#e9eef7">Le puse un robot que revisa el HTML</text>
+<text x="48" y="410" font-family="sans-serif" font-size="20" fill="#9fb0cc">Git · GitHub Actions</text></svg>
