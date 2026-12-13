@@ -1,4 +1,4 @@
-# Portafolio de Matías Mazo Moreno
+# Portafolio de Jheison Ibarguen Perea
 
 Portafolio personal en HTML, CSS y JavaScript, publicado con GitHub Pages.
 
